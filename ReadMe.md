@@ -28,6 +28,15 @@ Points to Remember:
 
 For any query raise issue or comment in the repository.
 
-Thank You
+---
 
-coded by: {Rishabh Mudgal}
+<div align="center">
+
+**⎬coded by⎨ ⌘‣ [Mr. Mudgal](https://github.com/mr-mudgal) | [LinkedIn](https://linkedin.com/in/mr-mudgal)**
+<br>
+*Code with intent. Ship with reliability.*
+<br>
+<br>
+[⬆ Back to Top](#-quantquery)
+
+</div>
